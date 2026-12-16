@@ -26,12 +26,13 @@ been adapted for portfolio purposes.
 ## How to Run
 ### Prerequisites
 - Qt Creator
-- Qt6
+- Qt6 (including Widgets and Xml modules)
 - A C++ compiler supported by your Qt kit
-- CMake
+- CMake 3.16 or later
 
 ### Running the Application
 1. Open this project using Qt Creator.
 2. Select a compatible build kit when prompted.
-3. Allow Qt Creator to configure the project.
-4. Build and Run the application.
+3. Ensure that the application's working directory is set to the generated build directory.
+4. Allow Qt Creator to configure the project.
+5. Build and Run the application.
